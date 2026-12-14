@@ -1,0 +1,18 @@
+# ===== 敏感 / 个人数据，绝不上传 =====
+cookies.json
+default_cookies.json
+downloads/
+
+# ===== 大体积二进制 / 离线包（建议放 GitHub Releases，不放仓库） =====
+python-*.exe
+musicdl_offline_install/
+MusicDL.exe
+MusicDL.spec
+
+# ===== 运行 / 打包产生的临时文件 =====
+__pycache__/
+*.py[cod]
+_build/
+dist/
+*.log
+*.tmp
